@@ -53,7 +53,9 @@ Format the response as JSON with the following structure:
   "tips": ["tip1", "tip2"]
 }`;
 
-    const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash-latest" });
+    const model = genAI.getGenerativeModel({
+  model: "gemini-1.5-flash-8b",
+});
     const result = await model.generateContent(prompt);
     const response = await result.response;
     const scheduleText = response.text();
@@ -118,7 +120,9 @@ Generate multiple choice questions. Format as JSON:
   ]
 }`;
 
-   const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash-latest" });
+   const model = genAI.getGenerativeModel({
+  model: "gemini-1.5-flash-8b",
+});
     const result = await model.generateContent(prompt);
     const response = await result.response;
     const quizText = response.text();
